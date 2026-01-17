@@ -1,5 +1,5 @@
 return function(use)
-    use({ "kepano/flexoki-neovim", name = "flexoki", config = function() require("config.theme") end })
+    use({ "EdenEast/nightfox.nvim", name = "nightfox", config = function() require("config.theme") end })
 
     use({
         "nvim-treesitter/nvim-treesitter",

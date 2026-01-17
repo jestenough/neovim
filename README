@@ -107,3 +107,5 @@ Hot keys
 <leader>fb -- list open buffers
 <leader>fh -- help tags
 
+<leader>th -- switch theme <light <--> dark>
+

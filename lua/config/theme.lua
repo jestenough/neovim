@@ -1,9 +1,14 @@
-require("flexoki").setup({
-    transparent = false,
-    dim_inactive = false,
+require("nightfox").setup({
+    options = {
+        transparent = false,
+        styles = {
+            comments = "italic",
+            keywords = "bold",
+            types = "italic",
+        },
+    },
 })
-
-vim.cmd.colorscheme("flexoki-dark")
+vim.cmd("colorscheme dayfox")
 
 vim.api.nvim_create_augroup("CustomCommentColor", { clear = true })
 vim.api.nvim_create_autocmd("VimEnter", {

@@ -56,3 +56,15 @@ n_mode("<leader>ff", "<cmd>Telescope find_files<CR>")
 n_mode("<leader>fg", "<cmd>Telescope live_grep<CR>")
 n_mode("<leader>fb", "<cmd>Telescope buffers<CR>")
 n_mode("<leader>fh", "<cmd>Telescope help_tags<CR>")
+
+-- Theme
+local dark_theme = "nightfox"
+local light_theme = "dayfox"
+
+vim.keymap.set("n", "<leader>th", function()
+    if vim.g.colors_name == dark_theme then
+        vim.cmd("colorscheme " .. light_theme)
+    else
+        vim.cmd("colorscheme " .. dark_theme)
+    end
+end, { desc = "Toggle Nightfox light/dark" })
